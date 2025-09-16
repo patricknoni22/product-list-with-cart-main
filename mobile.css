@@ -1,0 +1,265 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap');
+@media (max-width: 430px) {
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-family: "Red Hat Text", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 300;
+        font-style: normal;
+    }
+
+    .container {
+        margin: 10px;
+        padding: 5px;
+        display: grid;
+    }
+
+    h2 {
+        margin: 10px auto;
+    }
+
+    img {
+        width: 300px;
+        border-radius: 10px;
+    }
+   
+    .pics {
+        padding: 10px;
+    }
+    .pics p {
+        color: gray;
+    }
+
+    .pics h5 {
+        margin: 8px auto;
+    }
+
+    .cart-img {
+        margin: 0 auto;
+        position: relative;
+        top: -20px;
+        padding: 3px;
+        background-color: aliceblue;
+        /* text-align: center; */
+        border: 1px solid #222;
+        border-radius: 15px;
+        width: 180px;
+    }
+
+    .cart-img img {
+        width: 20px;
+        margin-right: 5px;
+        height: 30px;
+
+    }
+
+    .cart-btn {
+        border: none;
+        width: 100%;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .Add {
+        margin: 0 auto;
+        position: relative;
+        top: -20px;
+        padding: 3px;
+        background-color: orangered;
+        border: 1px solid #222;
+        border-radius: 15px;
+        width: 180px;
+
+    }
+
+
+       .Add img {
+           width: 30px;
+           background: none;
+           background-color: hsl(14, 86%, 42%);
+           margin: 0;
+           border: none;
+    
+       }
+
+    .Add {
+        display: none;
+    }
+
+    .cart-total {
+        width: 320px;
+        background-color: aliceblue;
+        margin: 5px;
+        padding: 10px;
+
+
+    }
+
+    .cart-total h2 {
+        color: orangered;
+    }
+
+    .cart-tot-img {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .cart-tot-img img {
+        width: 180px;
+
+    }
+
+    /* hidden cart btn */
+    .cart-btn1 {
+        display: none;
+    }
+
+    .cart-btn2 {
+        display: block;
+        width: 180px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+ .Total2 {
+     display: none;
+     text-align: center;
+ }
+
+ .Total2 p {
+     background-color: hsl(20, 50%, 98%);
+     padding: 9px;
+ }
+  .Total2 img{
+    width: 30px;
+    height: 30px;
+  }
+ .Total2 button {
+     width: 200px;
+     background-color: #c73a0f;
+     padding: 10px;
+     color: aliceblue;
+     border-radius: 20px;
+     margin: 10px;
+     border: none;
+ }
+
+ .Total3 {
+     display: block;
+ }
+/* java script div */
+ .jsdivs {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;padding: 8px;
+ }
+.divOneImg{
+    width: 20px;
+
+}
+.divOneImg:hover{
+    color: aliceblue;
+    background-color: black;
+}
+  .jsbtn {
+      width: 200px;
+      background-color: #c73a0f;
+      padding: 10px;
+      color: aliceblue;
+      border-radius: 20px;
+      margin: 10px;
+      border: none;
+  }
+
+  .Startorder {
+      width: 200px;
+      background-color: #c73a0f;
+      padding: 10px;
+      color: aliceblue;
+      border-radius: 20px;
+      border: none;
+      /* text-align: center; */
+      margin: 10px auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+  }
+
+  .Startorder:hover {
+      color: hsl(7, 20%, 60%);
+      background-color: rgba(190, 55, 13, 0.8);
+  }
+
+  .Total3 {
+      display: block;
+  }
+
+  #total-btn:hover {
+      background-color: #c73a0f;
+      color: black;
+  }
+
+  /* js styles */
+
+  .jsdivs {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px;
+
+  }
+
+  .divOneImg:hover {
+      color: aliceblue;
+      background-color: black;
+  }
+
+  .divOneImg {
+      width: 20px;
+  }
+
+  .white-main {
+      background-color: hsl(14, 25%, 72%)
+  }
+
+  .toogleDiv {
+    position: fixed;
+        bottom: 0;
+        left: 20px;
+      background-color: white;
+      padding: 10px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+      z-index: 1000;
+      width: 300px;
+      height: fit-content;
+      /* sits above desserts */
+
+
+
+  }
+  .mo-total-img{
+    width: 40px;
+    height: 40px;
+  }
+
+
+  .tooglejs {
+      background-color: hsl(14, 19%, 77%);
+  }
+
+
+}
